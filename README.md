@@ -25,7 +25,7 @@ I'm a student at **Kazan Federal University** 🎓, studying **Applied Mathemati
 <details>
 <summary><b>ML</b></summary>
 
-**[Boxing Punch Counter](https://github.com/LeonidMitrofanov/PunchCounter)** 
+**[Boxing Punch Counter](https://github.com/LeonidMitrofanov/PunchCounter)** 🥊
 - CV project for counting boxing punches using MediaPipe and OpenCV
 
 **[Credit Default Classification](https://github.com/LeonidMitrofanov/Innopolis_ML/blob/main/attestations/attestation1/Mitrofanov_Leonid_Attestation_1.ipynb)** 🏦📉
