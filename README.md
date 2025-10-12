@@ -25,11 +25,11 @@ I'm a student at **Kazan Federal University** 🎓, studying **Applied Mathemati
 <details>
 <summary><b>ML</b></summary>
 
+**[Boxing Punch Counter](https://github.com/LeonidMitrofanov/PunchCounter)** 
+- CV project for counting boxing punches using MediaPipe and OpenCV
+
 **[Credit Default Classification](https://github.com/LeonidMitrofanov/Innopolis_ML/blob/main/attestations/attestation1/Mitrofanov_Leonid_Attestation_1.ipynb)** 🏦📉
 - Exploratory Data Analysis (EDA) 🔍 + delivered actionable business insights and credit risk recommendations 💼
-
-**[House Price Prediction](https://github.com/LeonidMitrofanov/)** 🏡💰  
-- Exploratory Data Analysis (EDA) 🔍 + ML modeling to predict real estate prices
 
 </details>
 
