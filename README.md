@@ -1,6 +1,6 @@
 # Hi, I'm Leo! 👋
 
-I'm a student at **Kazan Federal University** 🎓, studying **Applied Mathematics** 🤖. My focus areas are **Machine Learning** 🧠,  **Deep Learning** 🖼️ and **Computer Vision** 👀. I'm passionate about advancing my skills in **developing practical solutions** 💻.
+I'm a student at **Kazan Federal University** 🎓, studying **Applied Mathematics** 🤖. My focus areas are **Machine Learning**,  **Deep Learning**. I'm passionate about advancing my skills in **developing practical solutions** 💻.
 
 ## 🔍 About Me
 
