@@ -65,4 +65,4 @@ I'm a student at **Kazan Federal University** 🎓, studying **Applied Mathemati
 
 ## 📬 Contact
 - 📧 **Email**: [alforfon@bk.ru](mail:alforfon@bk.ru)
-- 📱 **Telegram**: [@alforfon_chik](https://t.me/alforfon_chik)
+- 📱 **Telegram**: [@Leonid_ML](https://t.me/Leonid_ML)
