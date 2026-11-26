@@ -1,68 +1,70 @@
-# Hi, I'm Leo! 👋
+# Леонид Митрофанов
 
-I'm a student at **Kazan Federal University** 🎓, studying **Applied Mathematics** 🤖. My focus areas are **Machine Learning**,  **Deep Learning**. I'm passionate about advancing my skills in **developing practical solutions** 💻.
+**Middle ML Engineer @ Yandex**
 
-## 🔍 About Me
+Занимаюсь разработкой моделей машинного обучения в команде международной рекламы Яндекса.
+
+Студент КФУ, направление «Прикладная математика и искусственный интеллект».
+
+## Опыт работы
+
+**Yandex — Middle ML Engineer**
+- Международная реклама.
+- Разработка и поддержка ML-решений.
+
+**Yandex — ML Engineer Intern**
+- R&D, команда голосовой активации Алисы.
+- Разработка ML-решений.
+
+## Образование
+
+**Казанский федеральный университет**
+- Прикладная математика и искусственный интеллект.
+- Окончание: 2027.
+
+## Технологии
+
+- **Languages:** Python, C/C++
+- **ML:** Machine Learning, Deep Learning, Computer Vision
+- **Data:** SQL
+- **Tools:** Git, Docker, Bash
+- **OS:** Linux, macOS, Windows
+
+## Проекты
 
 <details>
-<summary><b>Technical Skills</b> 🛠️</summary>
+<summary><b>Machine Learning</b></summary>
 
-- Languages: **Python**, **C/C++**
-- Database: **SQL**
-- DevOps: **Bash**, **Docker**
-- VCS: **Git** (GitHub/GitLab)
-- OS: **MacOS**, **Linux**, **Windows**
-</details>
-
-<details>
-<summary><b>Online Profiles</b> 🌐</summary>
-   
-- **LeetCode**: [MitrofanovLeonid](https://leetcode.com/u/MitrofanovLeonid/)
-</details>
-
-## 🚀 Projects
-
-<details>
-<summary><b>ML</b></summary>
-
-**[Boxing Punch Counter](https://github.com/LeonidMitrofanov/PunchCounter)** 🥊
-- CV project for counting boxing punches using MediaPipe and OpenCV
-
-**[Credit Default Classification](https://github.com/LeonidMitrofanov/Innopolis_ML/blob/main/attestations/attestation1/Mitrofanov_Leonid_Attestation_1.ipynb)** 🏦📉
-- Exploratory Data Analysis (EDA) 🔍 + delivered actionable business insights and credit risk recommendations 💼
+- [Boxing Punch Counter](https://github.com/LeonidMitrofanov/PunchCounter) — подсчёт ударов в боксе с использованием MediaPipe и OpenCV.
+- [Credit Default Classification](https://github.com/LeonidMitrofanov/Innopolis_ML/blob/main/attestations/attestation1/Mitrofanov_Leonid_Attestation_1.ipynb) — анализ данных и классификация кредитных дефолтов.
 
 </details>
 
 <details>
 <summary><b>Python</b></summary>
 
-**[CodeRun Analytics Bot](https://github.com/LeonidMitrofanov/YandexCodeRun_bot)** 📊🤖
-- Telegram bot that parses CodeRun competition data and provides analytics with visualizations
+- [CodeRun Analytics Bot](https://github.com/LeonidMitrofanov/YandexCodeRun_bot) — сбор и анализ данных соревнований CodeRun.
+- [Gamification Telegram Bot](https://github.com/LeonidMitrofanov/Gamification_tg_bot) — Telegram-бот с системой заданий и вознаграждений.
 
-**[Gamification Telegram Bot](https://github.com/LeonidMitrofanov/Gamification_tg_bot)** 🎮🤖
-- A bot that incentivizes user engagement through tasks ✅ and reward points 🎯
 </details>
 
 <details>
 <summary><b>C/C++</b></summary>
 
-**[Three-Body Problem Simulator](https://github.com/LeonidMitrofanov/Three-Body_Problem)** 🌍🌕🛰️  
-- Simulates celestial mechanics using **Runge-Kutta 4th-order** in C++
-   
-**[Matrix](https://github.com/LeonidMitrofanov/s21_matrix)** 📐  
-- Matrix operations (addition, multiplication, determinants) in C
+- [Three-Body Problem](https://github.com/LeonidMitrofanov/Three-Body_Problem) — численное моделирование задачи трёх тел.
+- [Matrix](https://github.com/LeonidMitrofanov/s21_matrix) — библиотека матричных операций.
+- [Math](https://github.com/LeonidMitrofanov/s21_math) — реализация функций `math.h`.
+- [Decimal](https://github.com/LeonidMitrofanov/s21_decimal) — библиотека десятичной арифметики.
+- [String](https://github.com/LeonidMitrofanov/s21_string) — реализация функций `string.h`.
 
-**[Math](https://github.com/LeonidMitrofanov/s21_math)** ➗
-- Replica of `math.h` for numerical computations in C
-
-**[Decimal](https://github.com/LeonidMitrofanov/s21_decimal)** 💰  
-- Precision arithmetic library for financial calculations in C
-
-**[String](https://github.com/LeonidMitrofanov/s21_string)** 🔠  
-- Custom `string.h` implementation with `sprintf`/`sscanf` support in C
 </details>
 
+## Профили
 
-## 📬 Contact
-- 📧 **Email**: [alforfon@bk.ru](mail:alforfon@bk.ru)
-- 📱 **Telegram**: [@Leonid_ML](https://t.me/Leonid_ML)
+- [LeetCode](https://leetcode.com/u/MitrofanovLeonid/)
+- [GitHub](https://github.com/LeonidMitrofanov)
+
+## Контакты
+
+- Email: [alforfon@bk.ru](mailto:alforfon@bk.ru)
+- Telegram: [@Leonid_ML](https://t.me/Leonid_ML)
